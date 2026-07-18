@@ -131,8 +131,7 @@ tunnel: ${TUNNEL_UUID}
 credentials-file: ${CLOUDFLARED_DIR}/${TUNNEL_UUID}.json
 
 ingress:
-  - hostname: ${TUNNEL_DOMAIN}
-    path: '^${escaped_path}$'
+  - path: '^${escaped_path}$'
     service: ${LOCAL_SERVICE}
   - service: http_status:404
 EOF
