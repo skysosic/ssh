@@ -200,7 +200,7 @@ show_result() {
 main() {
   clear 2>/dev/null || true
   echo "=========================================="
-  echo "       Cloudflare Tunnel 一键安装脚本"
+  echo "       MK 一键安装脚本v1.0"
   echo "=========================================="
   echo "1. 开始安装"
   echo "2. 退出脚本"
